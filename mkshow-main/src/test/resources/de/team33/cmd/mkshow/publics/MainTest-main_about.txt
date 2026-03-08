@@ -1,6 +1,8 @@
 +------------------------------------------------------------------------------
 | MainTest about
 |
+| ${project.description}
+|
 | Product Group:   ${project.groupId}
 | Product Name:    ${project.artifactId}
 | Product Version: ${project.version}

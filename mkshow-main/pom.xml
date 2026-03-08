@@ -14,7 +14,7 @@
     <packaging>jar</packaging>
 
     <name>CMD MkShow Main</name>
-    <description>Generate a html based slide show by scanning a directory for image files - main module.</description>
+    <description>Generate a html based slide show by scanning a directory for image files.</description>
 
     <dependencies>
         <dependency>
