@@ -1,0 +1,9 @@
+Your request:
+
+    %1$s
+
+Expected request scheme:
+
+    %2$s json JSON_PATH IMAGE_PATH
+
+    to generate a list of images as a JSON file.

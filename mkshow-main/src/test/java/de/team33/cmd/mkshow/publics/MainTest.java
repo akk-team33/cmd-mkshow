@@ -72,4 +72,14 @@ class MainTest {
 
         assertEquals(expected, result);
     }
+
+    @Test
+    final void main_json() throws Exception {
+        final String expected = String.format(TextIO.read(MainTest.class, "MainTest-main_json.txt"));
+
+        final String result = Redirected.outputOf(() -> Main.main(SHELL_CMD_NAME, "json"));
+        //System.out.println(result);
+
+        assertEquals(expected, result);
+    }
 }

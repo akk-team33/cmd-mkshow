@@ -15,7 +15,8 @@ import static de.team33.cmd.mkshow.common.Util.cmdName;
 public enum Command {
 
     ABOUT(About::job, About.EXCERPT),
-    INFO(Info::job, Info.EXCERPT);
+    INFO(Info::job, Info.EXCERPT),
+    JSON(Json::job, Json.EXCERPT);
 
     private static final Values<Command> VALUES = Values.of(Command.class);
 

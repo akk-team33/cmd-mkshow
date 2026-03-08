@@ -1,0 +1,12 @@
++------------------------------------------------------------------------------
+| ${project.groupId} - MainTest - version ${project.version}
++------------------------------------------------------------------------------
+Your request:
+
+    MainTest json
+
+Expected request scheme:
+
+    MainTest json JSON_PATH IMAGE_PATH
+
+    to generate a list of images as a JSON file.%n%n
