@@ -8,14 +8,14 @@
         <version>2.0.2</version>
     </parent>
 
-    <groupId>de.team33.cmd.template</groupId>
-    <artifactId>template-root</artifactId>
-    <version>2.0.0-SNAPSHOT</version>
+    <groupId>de.team33.cmd.mkshow</groupId>
+    <artifactId>mkshow-root</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>CMD Template Root</name>
-    <description>A command line tool project template - root module.</description>
-    <url>https://github.com/akk-team33/cmd-template</url>
+    <name>CMD MkShow Root</name>
+    <description>Generate a html based slide show by scanning a directory for image files - root module.</description>
+    <url>https://github.com/akk-team33/cmd-mkshow</url>
 
     <licenses>
         <license>
@@ -34,9 +34,9 @@
     <scm child.scm.connection.inherit.append.path="false"
          child.scm.developerConnection.inherit.append.path="false"
          child.scm.url.inherit.append.path="false">
-        <connection>scm:git:git://github.com/akk-team33/cmd-template.git</connection>
-        <developerConnection>scm:git:ssh://github.com:akk-team33/cmd-template.git</developerConnection>
-        <url>https://github.com/akk-team33/cmd-template</url>
+        <connection>scm:git:git://github.com/akk-team33/cmd-mkshow.git</connection>
+        <developerConnection>scm:git:ssh://github.com:akk-team33/cmd-mkshow.git</developerConnection>
+        <url>https://github.com/akk-team33/cmd-mkshow</url>
     </scm>
 
     <properties>
@@ -47,8 +47,8 @@
     </properties>
 
     <modules>
-        <module>template-main</module>
-        <module>template-fat</module>
+        <module>mkshow-main</module>
+        <module>mkshow-fat</module>
     </modules>
 
     <dependencyManagement>

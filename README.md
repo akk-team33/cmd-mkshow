@@ -1,6 +1,6 @@
-# cmd-template
+# cmd-mkshow
 
-    A template command-line multi-module project
+    Generate a html based slide show by scanning a directory for image files.
 
 ## Requires
 
